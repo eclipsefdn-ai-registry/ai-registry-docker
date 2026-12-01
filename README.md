@@ -1,8 +1,6 @@
-# AI Registry — Docker (Inferred)
+# AI Registry — Docker
 
-> **Inferred vendor repository.** This repo is maintained by the [AI Registry](https://github.com/eclipsefdn-ai-registry/ai-registry-core) project, not by Docker. It pre-seeds the registry with Agent Skills Docker publishes for its products, and with MCP servers Docker operates or ships.
->
-> *This entry is based solely on information published through Docker's official public channels. Docker has not endorsed, approved or validated this listing, and is not necessarily participating in the AI Registry.*
+> The approvals below were compiled by the AI Registry maintainers while Docker was listed as an inferred organisation. Docker now maintains this repository itself.
 
 ## What this repo contains
 
