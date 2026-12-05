@@ -4,5 +4,16 @@
   "source": {
     "url": "https://github.com/docker/sbx-kits-contrib.git",
     "path": "skills/kit-author"
-  }
+  },
+  "installConfigs": [
+    {
+      "tool": "docker-sandboxes"
+    },
+    {
+      "tool": "docker-sandboxes-cloud"
+    },
+    {
+      "tool": "narwhal"
+    }
+  ]
 }

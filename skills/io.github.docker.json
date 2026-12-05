@@ -4,5 +4,16 @@
   "source": {
     "url": "https://github.com/docker/skills.git",
     "path": "skills/*"
-  }
+  },
+  "installConfigs": [
+    {
+      "tool": "docker-sandboxes"
+    },
+    {
+      "tool": "docker-sandboxes-cloud"
+    },
+    {
+      "tool": "narwhal"
+    }
+  ]
 }

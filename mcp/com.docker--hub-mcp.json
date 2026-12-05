@@ -10,5 +10,11 @@
     "type": "stdio",
     "command": "docker",
     "args": ["run", "-i", "--rm", "mcp/dockerhub", "--transport=stdio"]
-  }
+  },
+  "installConfigs": [
+    {
+      "tool": "docker-sandboxes",
+      "instructions": "Register the server once with `sbx mcp add dockerhub --command docker --args \"run,-i,--rm,mcp/dockerhub,--transport=stdio\"`, then start a sandbox with it (`sbx run <agent> --static-mcp dockerhub`) or attach it to a running one (`sbx mcp load dockerhub --sandbox <sandbox>`). The server runs on your host, so it needs Docker there."
+    }
+  ]
 }
