@@ -4,5 +4,16 @@
   "source": {
     "url": "https://github.com/docker/model-runner.git",
     "path": "cmd/cli/commands/skills/docker-model-runner"
-  }
+  },
+  "installConfigs": [
+    {
+      "tool": "docker-sandboxes"
+    },
+    {
+      "tool": "docker-sandboxes-cloud"
+    },
+    {
+      "tool": "narwhal"
+    }
+  ]
 }

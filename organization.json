@@ -3,5 +3,19 @@
   "name": "Docker",
   "description": "Run AI agents and containers safely, anywhere. Docker gives builders trusted sandboxes, governance, and a secure supply chain for modern software.",
   "website": "https://www.docker.com",
-  "color": "#6172FF"
+  "color": "#6172FF",
+  "tools": [
+    {
+      "id": "docker-sandboxes",
+      "name": "Docker Sandboxes"
+    },
+    {
+      "id": "docker-sandboxes-cloud",
+      "name": "Docker Sandboxes Cloud"
+    },
+    {
+      "id": "narwhal",
+      "name": "Narwhal"
+    }
+  ]
 }

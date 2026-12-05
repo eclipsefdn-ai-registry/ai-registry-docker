@@ -9,5 +9,15 @@
   "config": {
     "type": "streamable-http",
     "url": "https://dhi.io/mcp"
-  }
+  },
+  "installConfigs": [
+    {
+      "tool": "docker-sandboxes",
+      "instructions": "Register the server once with `sbx mcp add dhi --url https://dhi.io/mcp`, then start a sandbox with it (`sbx run <agent> --static-mcp dhi`) or attach it to a running one (`sbx mcp load dhi --sandbox <sandbox>`)."
+    },
+    {
+      "tool": "docker-sandboxes-cloud",
+      "instructions": "Connect https://dhi.io/mcp as an MCP server in Docker Agentic Platform, using the same Docker account you use with sbx, then load it into a running cloud sandbox with `sbx --cloud mcp load <server-name> --sandbox <sandbox>`. Cloud sandboxes don't use servers registered locally with `sbx mcp add`."
+    }
+  ]
 }

@@ -4,6 +4,14 @@
 
 ## What this repo contains
 
+**Tools** (in `organization.json`): the Docker products that consume the artifacts below. Each approval names the tools it works in through `installConfigs`, which is what a tool's page in the registry lists.
+
+- **Docker Sandboxes** (`docker-sandboxes`) — the `sbx` CLI, which runs agents in isolated sandboxes on your machine ([docs](https://docs.docker.com/ai/sandboxes/)). All the skills below, and both MCP servers through the sbx MCP gateway (`sbx mcp add`, then `--static-mcp` or `sbx mcp load`).
+- **Docker Sandboxes Cloud** (`docker-sandboxes-cloud`) — `sbx --cloud`, the same sandboxes run by Docker Agentic Platform ([docs](https://docs.docker.com/ai/sandboxes/cloud/)). All the skills below, and the DHI MCP Server. Cloud sandboxes only load MCP servers connected in Docker Agentic Platform, not ones registered locally with `sbx mcp add`, so the stdio Docker Hub MCP Server isn't linked.
+- **Narwhal** (`narwhal`) — a Mac app from [Docker Studio](https://dockerstud.io) where coding agents run, each in its own Docker Sandbox. All the skills below, which Narwhal installs into a sandbox from their public GitHub repositories. No MCP servers are linked: Narwhal's docs don't describe adding an arbitrary MCP server.
+
+None of the tools has a deep-link install scheme, so the approvals carry no `installUrl`; the MCP entries carry `instructions` with the `sbx` commands instead.
+
 **Agent Skills:**
 
 - All skills under `skills/*` in [docker/skills](https://github.com/docker/skills) — Docker's own Agent Skills catalog (11 skills as of 2026-11-20: Dockerfile and build strategies, Compose patterns, project foundations, Docker Sandboxes lifecycle, network and credentials, kits, Docker Agent config, run and deploy, a destructive-command guardrail, and `docker-docs` for answering from current Docker documentation; the catalog's own `sbxenv.yaml` authoring skill was retired on 2026-11-13 and the equivalent is approved from `docker/sandbox-kit-spec` below). The repo's homepage is docs.docker.com/ai/skills/, and its README documents end-user installation (`npx skills add docker/skills`, `sbx skills add`, or a manual copy). The root `skills/` directory is canonical; `.agents/skills` and the per-tool `.claude-plugin`/`.codex-plugin`/`.cursor-plugin` wrappers are symlinks and adapters over it.
