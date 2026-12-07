@@ -5,5 +5,13 @@
   "source": {
     "image": "docker.io/sbx/droid-sessions",
     "tag": "latest"
-  }
+  },
+  "installConfigs": [
+    {
+      "tool": "docker-sandboxes"
+    },
+    {
+      "tool": "narwhal"
+    }
+  ]
 }

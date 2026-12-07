@@ -5,5 +5,13 @@
   "source": {
     "image": "docker.io/sbx/github-ssh",
     "tag": "latest"
-  }
+  },
+  "installConfigs": [
+    {
+      "tool": "docker-sandboxes"
+    },
+    {
+      "tool": "narwhal"
+    }
+  ]
 }

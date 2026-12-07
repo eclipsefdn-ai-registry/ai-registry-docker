@@ -5,5 +5,13 @@
   "source": {
     "image": "docker.io/sbx/claude-sessions",
     "tag": "latest"
-  }
+  },
+  "installConfigs": [
+    {
+      "tool": "docker-sandboxes"
+    },
+    {
+      "tool": "narwhal"
+    }
+  ]
 }
