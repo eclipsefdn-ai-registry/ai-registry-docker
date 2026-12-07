@@ -1,0 +1,9 @@
+{
+  "sandboxExtensionId": "io.docker/sbx/hermes-agent-sessions",
+  "date": "2026-12-07",
+  "format": "docker-kit-v3",
+  "source": {
+    "image": "docker.io/sbx/hermes-agent-sessions",
+    "tag": "latest"
+  }
+}
