@@ -1,0 +1,9 @@
+{
+  "sandboxExtensionId": "io.docker/sbx/pi-acp",
+  "date": "2026-12-07",
+  "format": "docker-kit-v3",
+  "source": {
+    "image": "docker.io/sbx/pi-acp",
+    "tag": "latest"
+  }
+}

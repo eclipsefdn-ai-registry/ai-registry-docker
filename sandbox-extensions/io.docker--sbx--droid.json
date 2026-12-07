@@ -1,0 +1,9 @@
+{
+  "sandboxExtensionId": "io.docker/sbx/droid",
+  "date": "2026-12-07",
+  "format": "docker-kit-v3",
+  "source": {
+    "image": "docker.io/sbx/droid",
+    "tag": "latest"
+  }
+}

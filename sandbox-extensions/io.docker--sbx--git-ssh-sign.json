@@ -1,0 +1,9 @@
+{
+  "sandboxExtensionId": "io.docker/sbx/git-ssh-sign",
+  "date": "2026-12-07",
+  "format": "docker-kit-v3",
+  "source": {
+    "image": "docker.io/sbx/git-ssh-sign",
+    "tag": "latest"
+  }
+}
