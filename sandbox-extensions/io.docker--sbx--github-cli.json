@@ -5,5 +5,16 @@
   "source": {
     "image": "docker.io/sbx/github-cli",
     "tag": "latest"
-  }
+  },
+  "installConfigs": [
+    {
+      "tool": "docker-sandboxes"
+    },
+    {
+      "tool": "docker-sandboxes-cloud"
+    },
+    {
+      "tool": "narwhal"
+    }
+  ]
 }
