@@ -11,9 +11,6 @@
       "tool": "docker-sandboxes"
     },
     {
-      "tool": "docker-sandboxes-cloud"
-    },
-    {
       "tool": "narwhal"
     }
   ]
